@@ -65,6 +65,7 @@
 |--------|-------------|-------|
 | [**Hall-e**](https://github.com/hugo38rodrigues/hall-e) | Application mobile permettant de suivre le planning et les horaires de diffusion de vos équipes d'e-sport favorites. | Flutter · Node · SQL |
 | [**GazSensorRobot**](https://github.com/hugo38rodrigues/GazSensorRobot) | Robot détecteur d'incendie dans une usine | Arduino · C++|
+| [**Plateforme de suivis des formations Pompiers**](https://github.com/hugo38rodrigues/training-tracking-platform-firefighters) | Application web permettant de suivre les formations des agents | React/TS · Java Spring boot · Postgress |
 
 ---
 
