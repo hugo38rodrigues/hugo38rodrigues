@@ -23,8 +23,8 @@
 
 ### 🚀 À propos de moi
 
-- 🔭 Je travaille actuellement sur **mon site perso et des projets embarqués Arduino**
-- 🌱 J'apprends en ce moment le **C/C++**
+- 🔭 Je travaille actuellement sur **un dashboard de suivis des formations des pompier et mon application Hall-E**
+- 🌱 J'apprends en ce moment le **Java**
 
 ---
 
