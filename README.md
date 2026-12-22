@@ -23,7 +23,7 @@
 
 ### 🚀 À propos de moi
 
-- 🔭 Je travaille actuellement sur **un dashboard de suivis des formations des pompier et mon application Hall-E**
+- 🔭 Je travaille actuellement sur **un dashboard de suivis des formations de pompier et mon application Hall-E**
 - 🌱 J'apprends en ce moment le **Java**
 
 ---
